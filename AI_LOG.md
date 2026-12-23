@@ -7,9 +7,11 @@
 
 | Tool | Used for | What I verified myself |
 |---|---|---|
-| | concepts / code / drafting / proof attempts | |
+| ChatGPT / Codex, 23 Dec 2026 | Reviewed the handout, restored the starter paths, drafted the README and proposed a four-day plan. | Independent student review pending. |
 
-## The AI proof I obtained
+The assistant matched all eight uploaded Git blob IDs against the course archive before moving files. The supplied Python source was left unchanged. No experiments were run in this setup step.
+
+## AI proof and critique (pending)
 
 **Prompt:**
 

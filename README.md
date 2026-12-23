@@ -1,45 +1,31 @@
-# P vs NP — CEN336E Project 3
+# P versus NP · CEN336E Project 3
 
-**Name:**
-**Student ID:**
-**Side I am attempting:**  ☐ P = NP   ☐ P ≠ NP
-**Attack route (handout §7):**
+**Selected position:** P = NP (a conjecture for this project)  
+**Status:** Week 1 · repository setup · 23 December 2026
 
-## The statement I am trying to prove
+## Question and scope
 
-> Write the formal statement here, with its quantifiers and your model of
-> computation. One or two sentences. Fill this in on day one — it is your
-> first commit.
+Does every decision problem with polynomially verifiable certificates also have a deterministic polynomial-time decision procedure? The distinction between checking a supplied certificate and deciding whether one exists motivates the choice of P = NP.
 
-## Why I chose this side
+**Formal target.** In the deterministic Turing machine model, for every language $L \in NP$ there exist a deterministic decider $M$, a constant $c > 0$ and an integer $k \ge 0$ such that for every binary string $x$, $M(x)$ accepts exactly when $x \in L$ and halts within $c(1+|x|)^k$ steps. This states the inclusion $NP \subseteq P$. The reverse inclusion follows because a verifier can ignore its certificate.
 
-> One paragraph.
+**Proposed focus for review:** examine the distinction between verification and decision. A specific construction is still pending. No proof or experimental result is claimed.
 
-## Where things stand
+## Four-day plan
 
-| | |
-|---|---|
-| Current status | *in progress / attempt failed at Lemma n / abandoned route, switched to …* |
-| Main gap | *one line: the step I cannot justify* |
-| Last updated | |
+| Date | Work | Completion check |
+| --- | --- | --- |
+| 23 Dec | Restore the starter layout, document the position and open the AI log. | All eight starter paths accounted for. |
+| 24 Dec | Record the student's chosen route and argument in [the attempt](PROOF_ATTEMPT.md). | Each claim states its assumptions and unresolved steps are marked. |
+| 25 Dec | Collect the student's evidence and review [the gap analysis](GAP_ANALYSIS.md). | Each reported measurement has a command and each conclusion states its limits. |
+| 26 Dec | Review the AI critique, references and 4–6 page PDF against the handout. | Check the public link on the title page, figure instructions and commit history. |
 
-## How to reproduce my results
+The handout requires at least ten commits across at least three dates. The initial upload recorded the side in its commit message. The formal target was documented in a later commit. The original history is preserved.
 
-```
-python experiments/dpll.py --demo
-python experiments/dpll.py --sweep --n 30 --out results/sweep_30.json
-python experiments/dpll.py --scale --ratio 4.26 --out results/scale.json
-```
+## Repository guide
 
-> Add one line per figure in your report: which command produced it.
-> Python 3.10+; no third-party packages required (matplotlib only for plots).
+- [Experiments](experiments/README.md) contains the supplied Python starter. Python 3.10 or later is required.
+- [Abandoned ideas](attempts/README.md) records discarded ideas and the reasons for dropping them.
+- [AI log](AI_LOG.md) distinguishes AI assistance from independent checks.
 
-## Files
-
-| File | What is in it |
-|---|---|
-| `PROOF_ATTEMPT.md` | the attempt: numbered claims and lemmas |
-| `GAP_ANALYSIS.md` | where it breaks and why — the file that matters most |
-| `AI_LOG.md` | what I asked an AI, what it answered, what was wrong with it |
-| `experiments/` | code, data and plots |
-| `attempts/` | ideas I abandoned, with one line each on why |
+Reproduction commands for report figures will be added when results are available.
