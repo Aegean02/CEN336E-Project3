@@ -1,7 +1,7 @@
 # P versus NP · CEN336E Project 3
 
 **Selected position:** P = NP (a conjecture for this project)  
-**Status:** Week 1 · repository setup · 23 December 2026
+**Status:** The position and formal target are documented. The proof attempt and gap analysis still contain the course templates.
 
 ## Question and scope
 
@@ -11,7 +11,7 @@ Does every decision problem with polynomially verifiable certificates also have 
 
 **Proposed focus for review:** examine the distinction between verification and decision. A specific construction is still pending. No proof or experimental result is claimed.
 
-## Four-day plan
+## Four-day plan (planned tasks)
 
 | Date | Work | Completion check |
 | --- | --- | --- |
@@ -24,7 +24,10 @@ The handout requires at least ten commits across at least three dates. The initi
 
 ## Repository guide
 
-- [Experiments](experiments/README.md) contains the supplied Python starter. Python 3.10 or later is required.
+- [Proof attempt](PROOF_ATTEMPT.md) provides space for the chosen approach, numbered claims and unresolved steps.
+- [Gap analysis](GAP_ANALYSIS.md) provides a template for linking each unresolved step to its evidence and limitations.
+- [Experiment notes](experiments/README.md) describe the purpose of the experiments directory.
+- [Python starter](experiments/dpll.py) is the course-supplied script for Python 3.10 or later.
 - [Abandoned ideas](attempts/README.md) records discarded ideas and the reasons for dropping them.
 - [AI log](AI_LOG.md) distinguishes AI assistance from independent checks.
 
